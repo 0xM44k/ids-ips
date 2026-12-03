@@ -1,0 +1,13 @@
+[project]
+name = "ids-ips"
+version = "1.0.0"
+description = "Replay IDS/IPS with a simulated Linux firewall journal."
+requires-python = ">=3.11"
+
+authors = [{ name = "Maak" }]
+readme = "README.md"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
